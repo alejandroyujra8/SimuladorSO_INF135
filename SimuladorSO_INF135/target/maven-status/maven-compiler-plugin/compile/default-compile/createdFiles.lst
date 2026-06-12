@@ -1,0 +1,14 @@
+PlanificacionDisco.class
+PlanificacionCPU$ResultadoCPU.class
+Proceso.class
+AsignacionArchivos$ResultadoArchivo.class
+ReemplazoPaginas$PasoMemoria.class
+Main.class
+PlanificacionDisco$ResultadoDisco.class
+AsignacionArchivos.class
+ReemplazoPaginas$ResultadoMemoria.class
+PlanificacionCPU$ResultadoProceso.class
+ReemplazoPaginas.class
+SolicitudArchivo.class
+GeneradorDatos.class
+PlanificacionCPU.class
