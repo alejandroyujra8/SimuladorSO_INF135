@@ -4,9 +4,7 @@
 
 **Materia:** INF-135 Sistemas Operativos  
 **Proyecto:** Simulador de Algoritmos de Sistemas Operativos  
-**Estudiante:** Yujra Paye, Alejandro Andres  
-**C.I.:** 14649722  
-**R.U.:** 1856011  
+**Estudiante:** Yujra Paye, Alejandro Andres   
 **Docente:** Lic. Ruben Alcon Lopez  
 
 ## Descripcion
